@@ -1,0 +1,65 @@
+/* This is a comment in CSS, you'll see a lot of these */
+
+
+
+
+/* 1. There are different ways to select HTML to style:
+        • By tag:    h1 { ... }
+        • By class:  .class-name { ... }
+        • By id:     #id-name { ... } 
+
+   Select your <h1> and change the text color to your favorite color! */
+   
+
+h1 {
+    color: blue;
+}
+/* 2. Change the background color of the whole page 
+      Hint: use the 'body' selector and the background-color property */ 
+
+body {
+      background-color: blueviolet;
+}
+
+
+/* 3. Change the font of the page 
+      Hint: body { font-family: ... } */
+
+body {
+      font-family:'Times New Roman', Times, serif;
+}
+
+
+/* 4. Add some spacing!
+      Try margin, padding, and border around one of your sections */
+
+body {
+      margin: 15px;
+}
+
+
+/* 5. Style your links
+      Make links a different color, then add a hover effect with :hover */
+
+a:hover {
+      background-color: brown;
+      font-size: 20px;
+
+}
+
+/* 6. Style your list
+      Change the bullet style (list-style-type), or remove bullets */
+
+li {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      color: green;
+      line-height: 2.0
+}
+
+/* 7. Challenge step
+      Pick ANY element and make it stand out:
+      - change font-size
+      - add border-radius
+      - center it with text-align
+      - get creative!
+*/
